@@ -1,4 +1,4 @@
-# *Domain-Driven Design (DDD)
+# Domain-Driven Design (DDD)
 
 **Domain-Driven Design (DDD)** is an approach to software development that emphasizes the importance of understanding and modeling the core domain of a system in an abstract, conceptual manner. The goal of DDD is to create a shared model between developers, domain experts, and other stakeholders to ensure the software accurately reflects the real-world domain it's intended to serve.
 
